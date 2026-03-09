@@ -53,7 +53,7 @@ jobs:
             type=sha,prefix=${{ env.TAG_PREFIX }}
       - name: Build and push Docker image
         id: push
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: avd/${{ matrix.avd_version }}
           build-args: |
